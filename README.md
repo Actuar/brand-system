@@ -1,120 +1,128 @@
-# Actuar — Brand Kit
+# Actuar · Brand System
 
-Ativos de marca da Actuar: logo completo, símbolo, wordmark, gradientes e folha de impressão, em SVG, PNG e PDF vetorial.
+Actuar brand assets and usage rules: full logo, symbol, wordmark, gradients and print sheet, in SVG, PNG and vector PDF.
+
+`index.html` is the brand system page (in Portuguese), with usage rules, measured contrast, tokens and every download. It is live at https://actuar.github.io/brand-system/. `the-new-brand.html` is the page that presents the rebrand.
+
+File names are in Portuguese on purpose: the pages at https://actu.ar link to these files by name.
 
 ---
 
-## Conceito de cor
+## Color concept
 
-O símbolo carrega a cor; o wordmark carrega o nome. O nome recua em um neutro escuro para o símbolo colorido ser o protagonista — ele é o ativo distintivo da marca.
+The symbol carries the color and the wordmark carries the name. The name steps back into a dark neutral so the colored symbol leads: it is the distinctive asset of the brand.
 
-O neutro não é preto puro (`#000000` é duro e barato em marca): é um **quase-preto azulado** `#0A1130`, ainda dentro da família estrutura/azul do sistema. Neutro com sotaque, não genérico.
+The neutral is not pure black (`#000000` is harsh and cheap on a brand). It is a **blue-tinted near-black** `#0A1130`, still inside the structure/blue family of the system. A neutral with an accent, not a generic one.
 
-| Papel | Cor | Significado |
+| Role | Color | Meaning |
 |---|---|---|
-| Laranja | `#FB5423` | energia & ação — o humano |
-| Azul | `#1B2FEB` | confiança & estrutura — o core |
-| Ciano | `#1FEFFF` | movimento & recorrência — o fluxo |
-| Wordmark | `#0A1130` | quase-preto azulado — a base |
-| Branco | `#FFFFFF` | reverso / reserva |
+| Orange | `#FB5423` | energy & action: the human |
+| Blue | `#1B2FEB` | trust & structure: the core |
+| Cyan | `#1FEFFF` | movement & recurrence: the flow |
+| Wordmark | `#0A1130` | blue-tinted near-black: the base |
+| White | `#FFFFFF` | reverse / paper |
 
 ---
 
-## Estrutura
+## Structure
 
 ```
-actuar-brand-kit/
-├── logo/        Lockup completo (símbolo + wordmark)
-├── wordmark/    Só o nome, sem símbolo
-├── symbol/      Só o símbolo (marca/ícone) + favicons .ico
-├── gradient/    Símbolo, wordmark e bloco em gradiente (2 e 3 cores) — peças expressivas
-├── comemorativas/ Logos temáticos para datas especiais (Brasil, Dia dos Namorados, Halloween…)
-├── print/       PDF multipágina pronto para a gráfica
-├── wallpapers/  Papéis de parede — desktop e mobile (em breve)
-└── social/      Templates para redes sociais (em breve)
+brand-system/
+├── index.html      Brand system (full page)
+├── logo/           Full lockup (symbol + wordmark)
+├── wordmark/       Name only, no symbol
+├── symbol/         Symbol only (mark/icon) + .ico favicons
+├── gradient/       Symbol, wordmark and block in gradient (2 and 3 colors), for expressive pieces
+├── comemorativas/  Themed logos for special dates (Brazil, Valentine's Day, Halloween)
+├── print/          Multi-page PDF ready for print vendors
+├── wallpapers/     Wallpapers, desktop and mobile (coming soon)
+└── social/         Social media templates (coming soon)
 ```
 
-### logo/ — lockup completo
+### logo/ · full lockup
 
-| Arquivo | Uso |
+| File | Use |
 |---|---|
-| `actuar-logo-cor-fundo-claro` | Colorido + nome `#0A1130`, sobre fundo claro/branco. **Uso padrão.** |
-| `actuar-logo-cor-fundo-escuro` | Colorido + nome branco, sobre fundo azul/escuro ou foto. |
-| `actuar-logo-mono-escura` | Tudo `#0A1130` (1 tinta), sobre fundo claro. Carimbo, fax, 1 cor. |
-| `actuar-logo-mono-branca` | Tudo branco (1 tinta), sobre fundo escuro. |
+| `actuar-logo-cor-fundo-claro` | Color symbol + `#0A1130` name, on light/white backgrounds. **Default.** |
+| `actuar-logo-cor-fundo-escuro` | Color symbol + white name, on blue/dark backgrounds or photos. |
+| `actuar-logo-mono-escura` | All `#0A1130` (1 ink), on light backgrounds. Stamps, fax, one-color print. |
+| `actuar-logo-mono-branca` | All white (1 ink), on dark backgrounds. |
 
-### wordmark/ — só o nome
+### wordmark/ · name only
 
-| Arquivo | Cor | Uso |
+| File | Color | Use |
 |---|---|---|
-| `actuar-wordmark-claro` | `#0A1130` | Primário, sobre fundo claro. Contraste 18.5:1. |
-| `actuar-wordmark-branca` | `#FFFFFF` | Reverso, sobre fundo escuro/azul. |
-| `actuar-wordmark-vibrante` | `#1B2FEB` | Opcional, peças de marketing. Contraste 7.92:1. |
+| `actuar-wordmark-claro` | `#0A1130` | Primary, on light backgrounds. Contrast 18.5:1. |
+| `actuar-wordmark-branca` | `#FFFFFF` | Reverse, on dark/blue backgrounds. |
+| `actuar-wordmark-vibrante` | `#1B2FEB` | Optional, marketing pieces. Contrast 7.92:1. |
 
-### symbol/ — só o símbolo
+### symbol/ · symbol only
 
-A marca isolada (sem o nome) — para favicon, app icon, avatar e usos em espaço reduzido.
+The mark alone, without the name, for favicons, app icons, avatars and small spaces.
 
-| Arquivo | Uso |
+| File | Use |
 |---|---|
-| `actuar-simbolo-cor` | Colorido (laranja/azul/ciano). Funciona em fundo claro **ou** escuro. Padrão. |
-| `actuar-simbolo-escuro` | Monocromático `#0A1130`, sobre fundo claro. |
-| `actuar-simbolo-branco` | Monocromático branco, sobre fundo escuro. |
+| `actuar-simbolo-cor` | Color (orange/blue/cyan). Works on light **or** dark backgrounds. Default. |
+| `actuar-simbolo-escuro` | Single-color `#0A1130`, on light backgrounds. |
+| `actuar-simbolo-branco` | Single-color white, on dark backgrounds. |
 
-Favicons `.ico` (multi-resolução 16→256px) para cada versão, mais um `favicon.ico`
-genérico (= colorido). Uso: `<link rel="icon" href="favicon.ico">`.
+Each version ships a multi-resolution `.ico` (16 to 256 px), plus a generic `favicon.ico` (the color one). Usage: `<link rel="icon" href="favicon.ico">`.
 
-### gradient/ — versões em gradiente
+### gradient/ · gradient versions
 
-Símbolo e wordmark com as cores da marca em degradê. Para capas, campanhas e momentos expressivos — **nunca como assinatura primária**.
+Symbol and wordmark with the brand colors in a gradient. For covers, campaigns and expressive moments, **never as the primary signature**.
 
-| Arquivo | Régua |
+| File | Ramp |
 |---|---|
-| `actuar-simbolo-gradiente-2cor` | Laranja → ciano (`#FB5423 → #1FEFFF`) — mais direta e contrastada. |
-| `actuar-simbolo-gradiente-3cor` | Laranja → azul → ciano (`#FB5423 → #1B2FEB → #1FEFFF`) — espectro completo. |
-| `actuar-wordmark-gradiente-2cor` | Laranja → ciano. |
-| `actuar-wordmark-gradiente-3cor` | Laranja → azul → ciano. |
-| `actuar-bloco-gradiente-2cor` | Bloco (símbolo + wordmark empilhados) em laranja → ciano. |
-| `actuar-bloco-gradiente-3cor` | Bloco em laranja → azul → ciano. |
+| `actuar-simbolo-gradiente-2cor` | Orange → cyan (`#FB5423 → #1FEFFF`), more direct and contrasted. |
+| `actuar-simbolo-gradiente-3cor` | Orange → blue → cyan (`#FB5423 → #1B2FEB → #1FEFFF`), the full spectrum. |
+| `actuar-wordmark-gradiente-2cor` | Orange → cyan. |
+| `actuar-wordmark-gradiente-3cor` | Orange → blue → cyan. |
+| `actuar-bloco-gradiente-2cor` | Block (symbol and wordmark stacked) in orange → cyan. |
+| `actuar-bloco-gradiente-3cor` | Block in orange → blue → cyan. |
 
-> A versão gradiente do wordmark contraria a regra de base (o nome recua no escuro). Reserve-a para peças expressivas; mantenha o wordmark sólido na assinatura padrão. Apenas SVG/PNG — sem PDF (gradiente não reproduz bem em CMYK).
+> The gradient wordmark goes against the base rule (the name steps back into the dark). Keep it for expressive pieces and use the solid wordmark in the standard signature. SVG and PNG only, no PDF, because the gradient does not reproduce well in CMYK.
 
-### comemorativas/ — logos temáticos
+### comemorativas/ · themed logos
 
-Versões especiais do logo para datas comemorativas e campanhas sazonais. Uso pontual — **nunca como assinatura institucional**.
+Special versions of the logo for commemorative dates and seasonal campaigns. Occasional use, **never as the institutional signature**.
 
-| Arquivo | Tema |
+| File | Theme |
 |---|---|
-| `actuar-logo-brasil` | Brasil — verde e amarelo, datas cívicas. |
-| `actuar-logo-dia-dos-namorados` | Dia dos Namorados — temática romântica. |
-| `actuar-logo-halloween` | Halloween — temática de terror/diversão. |
+| `actuar-logo-brasil` | Brazil: green and yellow, civic dates. |
+| `actuar-logo-dia-dos-namorados` | Valentine's Day (Dia dos Namorados). |
+| `actuar-logo-halloween` | Halloween. |
 
-> **Nunca** o wordmark sólido em laranja ou ciano. Laranja diria "ação/impulso"; ciano diria "movimento/recorrência" (e some no branco, 1.41:1). O símbolo é a energia; o wordmark é a base.
+> **Never** the solid wordmark in orange or cyan. Orange would say "action/impulse" and cyan would say "movement/recurrence" (and it disappears on white, 1.41:1). The symbol is the energy and the wordmark is the base.
 
 ---
 
-## Formatos
+## Download
 
-- **SVG** — vetorial, para web e telas. Fundo transparente.
-- **PNG** — raster com transparência, para uso rápido (slides, docs).
-- **PDF** — vetorial em curvas, para gráfica/impressão.
-- **ICO** — favicon multi-resolução (símbolo), 16→256px.
+The whole kit in one file: [actuar-brand-kit.zip](https://github.com/Actuar/brand-system/releases/latest/download/actuar-brand-kit.zip). It is rebuilt automatically on every change to `main` and holds `logo/`, `wordmark/`, `symbol/`, `gradient/`, `comemorativas/`, `print/` and this README.
 
-> Os gradientes saem apenas em SVG e PNG — sem PDF, pois o degradê não reproduz bem em CMYK.
+## Formats
 
-## Impressão
+- **SVG**: vector, for web and screens. Transparent background.
+- **PNG**: bitmap with transparency, for quick use (slides, docs).
+- **PDF**: outlined vector, for print.
+- **ICO**: multi-resolution favicon (symbol), 16 to 256 px.
 
-`print/actuar-folha-de-impressao.pdf` traz as 8 artes em curvas + a tabela de equivalência Pantone / CMYK.
+> Gradients ship in SVG and PNG only, no PDF, because the gradient does not reproduce well in CMYK.
 
-| Cor | HEX | Pantone (C) | CMYK |
+## Print
+
+`print/actuar-folha-de-impressao.pdf` holds the 8 outlined pieces plus the Pantone / CMYK equivalence table.
+
+| Color | HEX | Pantone (C) | CMYK |
 |---|---|---|---|
-| Laranja | `#FB5423` | 165 C | 0 · 75 · 90 · 0 |
-| Azul | `#1B2FEB` | 2727 C | 85 · 70 · 0 · 0 |
-| Ciano | `#1FEFFF` | 306 C | 55 · 0 · 5 · 0 |
+| Orange | `#FB5423` | 165 C | 0 · 75 · 90 · 0 |
+| Blue | `#1B2FEB` | 2727 C | 85 · 70 · 0 · 0 |
+| Cyan | `#1FEFFF` | 306 C | 55 · 0 · 5 · 0 |
 | Wordmark | `#0A1130` | 2767 C | 100 · 90 · 40 · 50 |
-| Branco | `#FFFFFF` | — | reserva do papel |
+| White | `#FFFFFF` | | paper |
 
-> Valores aproximados, em RGB nos arquivos. Atribuir perfil ICC e fechar PDF/X na gráfica; confirmar Pantone em leque físico antes da tiragem.
+> Approximate values, files are RGB. Assign the ICC profile and export PDF/X at the print vendor, and confirm Pantone against a physical swatch book before any print run.
 
 ---
 
@@ -122,22 +130,22 @@ Versões especiais do logo para datas comemorativas e campanhas sazonais. Uso po
 
 ```css
 :root {
-    /* Marca */
-    --brand-orange: #FB5423;   /* energia & ação — o humano */
-    --brand-blue:   #1B2FEB;   /* confiança & estrutura — o core */
-    --brand-cyan:   #1FEFFF;   /* movimento & recorrência — o fluxo */
+    /* Brand */
+    --brand-orange: #FB5423;   /* energy & action · the human */
+    --brand-blue:   #1B2FEB;   /* trust & structure · the core */
+    --brand-cyan:   #1FEFFF;   /* movement & recurrence · the flow */
     --brand-white:  #FFFFFF;
 
     /* Wordmark */
-    --brand-wordmark:         #0A1130;   /* primário — quase-preto azulado */
-    --brand-wordmark-reverse: #FFFFFF;   /* reverso sobre escuro/azul */
-    --brand-wordmark-vibrant: #1B2FEB;   /* opcional — versão colorida (marketing) */
+    --brand-wordmark:         #0A1130;   /* primary · blue-tinted near-black */
+    --brand-wordmark-reverse: #FFFFFF;   /* reverse on dark/blue */
+    --brand-wordmark-vibrant: #1B2FEB;   /* optional · colored version (marketing) */
 
-    /* Gradientes (peças expressivas) */
+    /* Gradients (expressive pieces) */
     --brand-gradient-2: linear-gradient(100deg, #FB5423, #1FEFFF);
     --brand-gradient-3: linear-gradient(100deg, #FB5423, #1B2FEB 52%, #1FEFFF);
 
-    /* Display P3 (telas modernas) */
+    /* Display P3 (modern screens) */
     --brand-orange-p3: color(display-p3 0.9110 0.3776 0.2157);
     --brand-blue-p3:   color(display-p3 0.1235 0.1823 0.8852);
     --brand-cyan-p3:   color(display-p3 0.4424 0.9236 0.9880);
