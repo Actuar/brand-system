@@ -1,16 +1,16 @@
 # Social
 
-Templates e peças para redes sociais da Actuar.
+Templates and pieces for Actuar's social media.
 
-_Em breve._ Sugestão de organização por formato:
+_Coming soon._ Suggested structure, by format:
 
 ```
 social/
-├── avatar/      400×400 (perfil)
-├── post/        1080×1080 (feed quadrado)
+├── avatar/      400×400 (profile)
+├── post/        1080×1080 (square feed)
 ├── story/       1080×1920 (stories / reels)
-└── banner/      1500×500 (capa Twitter/X), 1584×396 (capa LinkedIn)
+└── banner/      1500×500 (Twitter/X cover), 1584×396 (LinkedIn cover)
 ```
 
-Manter o símbolo como protagonista; wordmark em `#0A1130` sobre claro
-ou branco sobre escuro. Nunca o wordmark em laranja ou ciano.
+Keep the symbol as the lead; wordmark in `#0A1130` on light backgrounds
+or white on dark ones. Never the wordmark in orange or cyan.

@@ -1,8 +1,8 @@
 # Wallpapers
 
-Papéis de parede da marca Actuar — desktop e mobile.
+Actuar brand wallpapers, for desktop and mobile.
 
-_Em breve._ Adicione aqui os arquivos por resolução, ex.:
+_Coming soon._ Add the files here by resolution, for example:
 
 ```
 wallpapers/
@@ -10,5 +10,5 @@ wallpapers/
 └── mobile/    1179×2556 (iPhone), 1080×2340 (Android)
 ```
 
-Sugestão de nomenclatura: `actuar-wallpaper-<tema>-<largura>x<altura>.png`
-(ex.: `actuar-wallpaper-azul-1920x1080.png`).
+Suggested naming: `actuar-wallpaper-<theme>-<width>x<height>.png`
+(e.g. `actuar-wallpaper-blue-1920x1080.png`).

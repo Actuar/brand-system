@@ -4,8 +4,6 @@ Actuar brand assets and usage rules: full logo, symbol, wordmark, gradients and 
 
 `index.html` is the brand system page (in Portuguese), with usage rules, measured contrast, tokens and every download. It is live at https://actuar.github.io/brand-system/. `the-new-brand.html` is the page that presents the rebrand.
 
-File names are in Portuguese on purpose: the pages at https://actu.ar link to these files by name.
-
 ---
 
 ## Color concept
@@ -33,7 +31,7 @@ brand-system/
 ├── wordmark/       Name only, no symbol
 ├── symbol/         Symbol only (mark/icon) + .ico favicons
 ├── gradient/       Symbol, wordmark and block in gradient (2 and 3 colors), for expressive pieces
-├── comemorativas/  Themed logos for special dates (Brazil, Valentine's Day, Halloween)
+├── commemorative/  Themed logos for special dates (Brazil, Valentine's Day, Halloween)
 ├── print/          Multi-page PDF ready for print vendors
 ├── wallpapers/     Wallpapers, desktop and mobile (coming soon)
 └── social/         Social media templates (coming soon)
@@ -43,18 +41,18 @@ brand-system/
 
 | File | Use |
 |---|---|
-| `actuar-logo-cor-fundo-claro` | Color symbol + `#0A1130` name, on light/white backgrounds. **Default.** |
-| `actuar-logo-cor-fundo-escuro` | Color symbol + white name, on blue/dark backgrounds or photos. |
-| `actuar-logo-mono-escura` | All `#0A1130` (1 ink), on light backgrounds. Stamps, fax, one-color print. |
-| `actuar-logo-mono-branca` | All white (1 ink), on dark backgrounds. |
+| `actuar-logo-on-light` | Color symbol + `#0A1130` name, on light/white backgrounds. **Default.** |
+| `actuar-logo-on-dark` | Color symbol + white name, on blue/dark backgrounds or photos. |
+| `actuar-logo-mono-navy` | All `#0A1130` (1 ink), on light backgrounds. Stamps, fax, one-color print. |
+| `actuar-logo-mono-white` | All white (1 ink), on dark backgrounds. |
 
 ### wordmark/ · name only
 
 | File | Color | Use |
 |---|---|---|
-| `actuar-wordmark-claro` | `#0A1130` | Primary, on light backgrounds. Contrast 18.5:1. |
-| `actuar-wordmark-branca` | `#FFFFFF` | Reverse, on dark/blue backgrounds. |
-| `actuar-wordmark-vibrante` | `#1B2FEB` | Optional, marketing pieces. Contrast 7.92:1. |
+| `actuar-wordmark-navy` | `#0A1130` | Primary, on light backgrounds. Contrast 18.5:1. |
+| `actuar-wordmark-white` | `#FFFFFF` | Reverse, on dark/blue backgrounds. |
+| `actuar-wordmark-blue` | `#1B2FEB` | Optional, marketing pieces. Contrast 7.92:1. |
 
 ### symbol/ · symbol only
 
@@ -62,9 +60,9 @@ The mark alone, without the name, for favicons, app icons, avatars and small spa
 
 | File | Use |
 |---|---|
-| `actuar-simbolo-cor` | Color (orange/blue/cyan). Works on light **or** dark backgrounds. Default. |
-| `actuar-simbolo-escuro` | Single-color `#0A1130`, on light backgrounds. |
-| `actuar-simbolo-branco` | Single-color white, on dark backgrounds. |
+| `actuar-symbol-color` | Color (orange/blue/cyan). Works on light **or** dark backgrounds. Default. |
+| `actuar-symbol-navy` | Single-color `#0A1130`, on light backgrounds. |
+| `actuar-symbol-white` | Single-color white, on dark backgrounds. |
 
 Each version ships a multi-resolution `.ico` (16 to 256 px), plus a generic `favicon.ico` (the color one). Usage: `<link rel="icon" href="favicon.ico">`.
 
@@ -74,23 +72,23 @@ Symbol and wordmark with the brand colors in a gradient. For covers, campaigns a
 
 | File | Ramp |
 |---|---|
-| `actuar-simbolo-gradiente-2cor` | Orange → cyan (`#FB5423 → #1FEFFF`), more direct and contrasted. |
-| `actuar-simbolo-gradiente-3cor` | Orange → blue → cyan (`#FB5423 → #1B2FEB → #1FEFFF`), the full spectrum. |
-| `actuar-wordmark-gradiente-2cor` | Orange → cyan. |
-| `actuar-wordmark-gradiente-3cor` | Orange → blue → cyan. |
-| `actuar-bloco-gradiente-2cor` | Block (symbol and wordmark stacked) in orange → cyan. |
-| `actuar-bloco-gradiente-3cor` | Block in orange → blue → cyan. |
+| `actuar-symbol-gradient-2color` | Orange → cyan (`#FB5423 → #1FEFFF`), more direct and contrasted. |
+| `actuar-symbol-gradient-3color` | Orange → blue → cyan (`#FB5423 → #1B2FEB → #1FEFFF`), the full spectrum. |
+| `actuar-wordmark-gradient-2color` | Orange → cyan. |
+| `actuar-wordmark-gradient-3color` | Orange → blue → cyan. |
+| `actuar-block-gradient-2color` | Block (symbol and wordmark stacked) in orange → cyan. |
+| `actuar-block-gradient-3color` | Block in orange → blue → cyan. |
 
 > The gradient wordmark goes against the base rule (the name steps back into the dark). Keep it for expressive pieces and use the solid wordmark in the standard signature. SVG and PNG only, no PDF, because the gradient does not reproduce well in CMYK.
 
-### comemorativas/ · themed logos
+### commemorative/ · themed logos
 
 Special versions of the logo for commemorative dates and seasonal campaigns. Occasional use, **never as the institutional signature**.
 
 | File | Theme |
 |---|---|
-| `actuar-logo-brasil` | Brazil: green and yellow, civic dates. |
-| `actuar-logo-dia-dos-namorados` | Valentine's Day (Dia dos Namorados). |
+| `actuar-logo-brazil` | Brazil: green and yellow, civic dates. |
+| `actuar-logo-valentines-day` | Valentine's Day (Dia dos Namorados). |
 | `actuar-logo-halloween` | Halloween. |
 
 > **Never** the solid wordmark in orange or cyan. Orange would say "action/impulse" and cyan would say "movement/recurrence" (and it disappears on white, 1.41:1). The symbol is the energy and the wordmark is the base.
@@ -99,7 +97,7 @@ Special versions of the logo for commemorative dates and seasonal campaigns. Occ
 
 ## Download
 
-The whole kit in one file: [actuar-brand-kit.zip](https://github.com/Actuar/brand-system/releases/latest/download/actuar-brand-kit.zip). It is rebuilt automatically on every change to `main` and holds `logo/`, `wordmark/`, `symbol/`, `gradient/`, `comemorativas/`, `print/` and this README.
+The whole kit in one file: [actuar-brand-kit.zip](https://github.com/Actuar/brand-system/releases/latest/download/actuar-brand-kit.zip). It is rebuilt automatically on every change to `main` and holds `logo/`, `wordmark/`, `symbol/`, `gradient/`, `commemorative/`, `print/` and this README.
 
 ## Formats
 
@@ -112,7 +110,7 @@ The whole kit in one file: [actuar-brand-kit.zip](https://github.com/Actuar/bran
 
 ## Print
 
-`print/actuar-folha-de-impressao.pdf` holds the 8 outlined pieces plus the Pantone / CMYK equivalence table.
+`print/actuar-print-sheet.pdf` holds the 8 outlined pieces plus the Pantone / CMYK equivalence table.
 
 | Color | HEX | Pantone (C) | CMYK |
 |---|---|---|---|
